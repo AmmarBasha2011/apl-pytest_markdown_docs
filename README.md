@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة pytest_markdown_docs للغة APL
 
 مكتبة pytest_markdown_docs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_markdown_docs`.
